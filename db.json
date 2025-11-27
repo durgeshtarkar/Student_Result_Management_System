@@ -1,0 +1,39 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Rahul Sharma",
+      "section": "A",
+      "marks": 82,
+      "grade": "A"
+    },
+    {
+      "id": "2",
+      "name": "Neha Gupta",
+      "section": "B",
+      "marks": 74,
+      "grade": "B"
+    },
+    {
+      "id": "b4ff",
+      "name": "Durgesh Kumari tarkar",
+      "section": "3CB",
+      "marks": 89,
+      "grade": "A+"
+    },
+    {
+      "id": "10af",
+      "name": "deepika",
+      "section": "3CB",
+      "marks": 87,
+      "grade": "A+"
+    },
+    {
+      "id": "f90e",
+      "name": "durgaaaaaaaaaa",
+      "section": "3CB",
+      "marks": 100,
+      "grade": "A+"
+    }
+  ]
+}
